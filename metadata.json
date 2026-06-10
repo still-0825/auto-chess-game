@@ -1,0 +1,6 @@
+{
+  "name": "クアッド・タクティクス",
+  "description": "5x5のマスにパズルピース（クアッドピース）を配置してヒーローを強化し、襲いかかる敵を撃退する防衛パズルゲーム！ショップでピースの購入やバッグの拡張を行い、全9ウェーブを突破しましょう。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
